@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Credentials — ห้าม commit เด็ดขาด
+.claude_widget_config.json
+~/.claude_widget_config.json
+
+# Logs & PID
+*.log
+claude_widget.pid
+
+# macOS
+.DS_Store
